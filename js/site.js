@@ -1,5 +1,5 @@
 const NAV = [["/home/", "Home"], ["/updates/", "Updates"], ["/info/", "Info"], ["/terms/", "Terms"]];
-const API = "https://kestrel-server.nathanielmcnair3.workers.dev";
+const API = "https://api.kestrelmods.com";
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
